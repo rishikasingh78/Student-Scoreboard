@@ -1,0 +1,142 @@
+/* 🌌 Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #020b16;
+  color: #cce7ff;
+}
+
+/* 📦 Container */
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* 🎓 Heading */
+h1 {
+  text-align: center;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+h1 span {
+  color: #00f5d4;
+  text-shadow: 0 0 10px #00f5d4;
+}
+
+/* 🔥 Neon Line */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #00f5d4, transparent);
+  margin: 20px 0;
+}
+
+/* 📥 Form Section */
+.form {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #0d2a3a;
+  padding: 15px;
+  background: #071a2b;
+}
+
+.form input {
+  width: 40%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #0d2a3a;
+  color: white;
+}
+
+.form button {
+  width: 15%;
+  background: transparent;
+  border: 1px solid #00f5d4;
+  color: #00f5d4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #00f5d4;
+  color: black;
+}
+
+/* 📊 Stats Box */
+.stats {
+  display: flex;
+  margin-top: 20px;
+}
+
+.stat-box {
+  flex: 1;
+  border: 1px solid #0d2a3a;
+  padding: 20px;
+  text-align: center;
+  background: #071a2b;
+}
+
+.stat-box h2 {
+  color: #00f5d4;
+  font-size: 32px;
+}
+
+/* 📋 Table */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: #071a2b;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #0d2a3a;
+  text-align: center;
+}
+
+th {
+  color: #66cfff;
+  font-weight: bold;
+}
+
+/* 🟢 Pass / 🔴 Fail */
+.pass {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  padding: 3px 10px;
+  display: inline-block;
+}
+
+.fail {
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  padding: 3px 10px;
+  display: inline-block;
+}
+
+/* ✏️ Update Input */
+td input {
+  width: 60px;
+  padding: 5px;
+  background: transparent;
+  border: 1px solid #0d2a3a;
+  color: white;
+}
+
+/* 💾 Save Button */
+td button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  background: transparent;
+  border: 1px solid #00f5d4;
+  color: #00f5d4;
+  cursor: pointer;
+}
+
+td button:hover {
+  background: #00f5d4;
+  color: black;
+}
